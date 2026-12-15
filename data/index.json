@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-14",
+    "notes": "",
+    "photos": [],
+    "tipo": null,
+    "etiquetas": [],
+    "recovery_score": 83.0,
+    "hrv_rmssd_milli": 109.7,
+    "resting_heart_rate": 55.0,
+    "workouts": [
+      {
+        "sport_name": "dog-walking",
+        "strain": 4.1,
+        "average_heart_rate": 82,
+        "duration_min": 60
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "notes": "",
+    "photos": [],
+    "tipo": null,
+    "etiquetas": [],
+    "day_strain": 4.4,
+    "sleep_performance_percentage": 84.0,
+    "sleep_efficiency_percentage": 84.94741
+  },
+  {
     "date": "2026-12-12",
     "notes": "",
     "photos": [],
