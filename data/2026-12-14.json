@@ -14,5 +14,8 @@
       "average_heart_rate": 82,
       "duration_min": 60
     }
-  ]
+  ],
+  "day_strain": 4.4,
+  "sleep_performance_percentage": 79.0,
+  "sleep_efficiency_percentage": 78.78938
 }

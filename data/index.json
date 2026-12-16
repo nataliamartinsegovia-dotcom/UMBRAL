@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-15",
+    "notes": "",
+    "photos": [],
+    "tipo": null,
+    "etiquetas": [],
+    "recovery_score": 83.0,
+    "hrv_rmssd_milli": 111.2,
+    "resting_heart_rate": 55.0
+  },
+  {
     "date": "2026-12-14",
     "notes": "",
     "photos": [],
@@ -15,7 +25,10 @@
         "average_heart_rate": 82,
         "duration_min": 60
       }
-    ]
+    ],
+    "day_strain": 4.4,
+    "sleep_performance_percentage": 79.0,
+    "sleep_efficiency_percentage": 78.78938
   },
   {
     "date": "2026-12-13",
