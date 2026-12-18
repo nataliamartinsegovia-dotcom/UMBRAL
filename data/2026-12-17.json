@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-17",
+  "notes": "",
+  "photos": [],
+  "tipo": null,
+  "etiquetas": [],
+  "day_strain": 4.4,
+  "sleep_performance_percentage": 58.0,
+  "sleep_efficiency_percentage": 75.34294,
+  "workouts": [
+    {
+      "sport_name": "walking",
+      "strain": 7.1,
+      "average_heart_rate": 119,
+      "duration_min": 39
+    }
+  ]
+}
