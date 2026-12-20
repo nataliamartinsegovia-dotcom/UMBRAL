@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-20",
+    "notes": "",
+    "photos": [],
+    "tipo": null,
+    "etiquetas": [],
+    "recovery_score": 89.0,
+    "hrv_rmssd_milli": 112.3,
+    "resting_heart_rate": 55.0
+  },
+  {
     "date": "2026-12-19",
     "notes": "",
     "photos": [],
@@ -7,7 +17,10 @@
     "etiquetas": [],
     "recovery_score": 97.0,
     "hrv_rmssd_milli": 130.4,
-    "resting_heart_rate": 52.0
+    "resting_heart_rate": 52.0,
+    "day_strain": 5.0,
+    "sleep_performance_percentage": 89.0,
+    "sleep_efficiency_percentage": 88.99135
   },
   {
     "date": "2026-12-18",
@@ -18,7 +31,7 @@
     "recovery_score": 81.0,
     "hrv_rmssd_milli": 129.0,
     "resting_heart_rate": 48.0,
-    "day_strain": 4.0,
+    "day_strain": 4.6,
     "sleep_performance_percentage": 77.0,
     "sleep_efficiency_percentage": 83.600624
   },
