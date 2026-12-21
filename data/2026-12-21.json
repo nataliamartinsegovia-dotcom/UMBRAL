@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-21",
+  "notes": "",
+  "photos": [],
+  "tipo": null,
+  "etiquetas": [],
+  "recovery_score": 52.0,
+  "hrv_rmssd_milli": 94.0,
+  "resting_heart_rate": 60.0,
+  "workouts": [
+    {
+      "sport_name": "walking",
+      "strain": 4.6,
+      "average_heart_rate": 103,
+      "duration_min": 19
+    },
+    {
+      "sport_name": "walking",
+      "strain": 5.2,
+      "average_heart_rate": 114,
+      "duration_min": 17
+    },
+    {
+      "sport_name": "walking",
+      "strain": 4.8,
+      "average_heart_rate": 107,
+      "duration_min": 19
+    }
+  ]
+}
