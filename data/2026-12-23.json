@@ -13,15 +13,9 @@
       "strain": 4.7,
       "average_heart_rate": 98,
       "duration_min": 29
-    },
-    {
-      "sport_name": "walking",
-      "strain": 4.4,
-      "average_heart_rate": 97,
-      "duration_min": 24
     }
   ],
-  "day_strain": 5.6,
+  "day_strain": 5.8,
   "sleep_performance_percentage": 81.0,
   "sleep_efficiency_percentage": 82.87175
 }

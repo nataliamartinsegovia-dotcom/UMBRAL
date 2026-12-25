@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-25",
+    "notes": "",
+    "photos": [],
+    "tipo": null,
+    "etiquetas": [],
+    "recovery_score": 69.0,
+    "hrv_rmssd_milli": 128.5,
+    "resting_heart_rate": 58.0
+  },
+  {
     "date": "2026-12-24",
     "notes": "",
     "photos": [],
@@ -7,7 +17,10 @@
     "etiquetas": [],
     "recovery_score": 49.0,
     "hrv_rmssd_milli": 85.5,
-    "resting_heart_rate": 61.0
+    "resting_heart_rate": 61.0,
+    "day_strain": 5.6,
+    "sleep_performance_percentage": 66.0,
+    "sleep_efficiency_percentage": 91.772736
   },
   {
     "date": "2026-12-23",
@@ -24,15 +37,9 @@
         "strain": 4.7,
         "average_heart_rate": 98,
         "duration_min": 29
-      },
-      {
-        "sport_name": "walking",
-        "strain": 4.4,
-        "average_heart_rate": 97,
-        "duration_min": 24
       }
     ],
-    "day_strain": 5.6,
+    "day_strain": 5.8,
     "sleep_performance_percentage": 81.0,
     "sleep_efficiency_percentage": 82.87175
   },
